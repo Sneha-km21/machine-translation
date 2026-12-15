@@ -17,10 +17,8 @@ from english_kannada_mt import (
 
 PROJECT_DIR = Path(__file__).resolve().parent
 DEFAULT_MODEL = PROJECT_DIR / "models" / "en-kn.pt"
-DEFAULT_DATA = PROJECT_DIR / "data" / "train_part_10.tsv"
-QUICK_DATA = PROJECT_DIR / "data" / "train_quick.tsv"
-
-
+DEFAULT_DATA = PROJECT_DIR / "train_part_10.tsv"
+QUICK_DATA = PROJECT_DIR / "train_quick.tsv"
 def normalize_sentence(text: str) -> str:
     normalized = " ".join(text.strip().split()).casefold()
     normalized = re.sub(r"[^\w\s]", "", normalized, flags=re.UNICODE)
